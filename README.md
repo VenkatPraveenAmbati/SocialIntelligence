@@ -221,3 +221,4 @@ Full-Stack / Backend Engineer
 Focus: Backend Systems, Data Pipelines, Explainable AI
 
 ⸻
+📌 Future improvements and roadmap are documented in `FUTURE_ENHANCEMENTS.md`.
